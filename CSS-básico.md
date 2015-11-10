@@ -1,5 +1,6 @@
-CSS básico
-```html
-selector { propiedad : valor }
+# CSS básico
+
+** selector { propiedad : valor }**
+```css
 p { color : blue; }
 ```
