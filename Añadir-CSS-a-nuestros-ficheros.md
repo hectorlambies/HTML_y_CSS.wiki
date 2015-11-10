@@ -1,5 +1,5 @@
 Añadir CSS a nuestros ficheros  
-**1ª Forma**
+**1ª Forma**  
 No debe usarse
 ```css
 <!doctype html>
@@ -13,7 +13,7 @@ Hola Mundo
 </body>
 </html>
 ```
-**2ª Forma**
+**2ª Forma**  
 Se usa en raras ocasiones, cuando nuestra web consta de una sola página.
 ```css
 <!doctype html>
@@ -28,7 +28,7 @@ Hola Mundo
 </body>
 </html>
 ```
-**3ª Forma**
+**3ª Forma**  
 Uso correcto para incrustar CSS
 ```css
 <!doctype html>
