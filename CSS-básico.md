@@ -1,5 +1,5 @@
 CSS básico
 ```html
 selector { propiedad : valor }
-p { color : blue; )
+p { color : blue; }
 ```
