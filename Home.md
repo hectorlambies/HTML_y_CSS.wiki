@@ -1,1 +1,1 @@
-Welcome to the HTML_y_CSS wiki!
+[HTML basico](https://github.com/hectorlambies/HTML_y_CSS/wiki/Estructura-b%C3%A1sica-HTML)
