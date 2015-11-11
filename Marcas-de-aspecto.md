@@ -29,42 +29,42 @@
 ```
 **ins** 
  ```html
-<b></b>
+<b>elemento define inserta (añadido) de texto.</b>
 ```
 **kbd**  
 ```html
-<b></b>
+<b> Indican cosas que el ordenador debería decir al usuario y viceversa, según un típico concepto de Unix.</b>
 ```
 **mark** 
 ```html
-<b></b>
+<b>Resalta partes de un texto.</b>
 ```
 **q**  
 ```html
-<b></b>
+<b>Pone entre comillas el texto.</b>
 ```
 **samp** 
 ```html
-<b></b>
+<b> Indican cosas que el ordenador debería decir al usuario y viceversa, según un típico concepto de Unix.</b>
 ```
 **small**  
 ```html
-<b></b>
+<b>Define un texto mas pequeño.</b>
 ```
 **sub**  
 ```html
-<b></b>
+<b>Texto subindice.</b>
 ```
 **sup**  
 ```html
-<b></b>
+<b>Texto elevado.</b>
 ```
 **time**  
 ```html
-<b></b>
+<b>Establece una referencia de tiempo o fecha.</b>
 ```
 **var** 
 ```html
-<b> </b>
+<b>indica las variables de programación.</b>
 ```
 ```
