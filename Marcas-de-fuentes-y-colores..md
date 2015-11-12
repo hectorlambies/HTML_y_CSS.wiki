@@ -12,3 +12,4 @@ Marcas de fuentes y colores
 -DIN.
 -Futura.
 ```
+![Las 10 tipografías más usadas por diseñadores web](http://www.desarrolloweb.com/archivoimg/general/2320.jpg)
