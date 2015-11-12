@@ -2,7 +2,7 @@
 Marcas de fuentes y colores
 <p><font face="Arial, helvetica" color="blue">Este texto está en Arial o helvética y color azul</font></p>
 ```
-**Fuentes tipicas**
+**<h1>Fuentes tipicas</h1>**  
 -Sans-serif.  
 -Helvetica.  
 -Arial.  
