@@ -16,5 +16,5 @@ Marcas de fuentes y colores
 -Corbel.  
 
 ![Las 10 tipografías más usadas por diseñadores web](http://www.desarrolloweb.com/archivoimg/general/2320.jpg)  
-**Colores**
+<h1>**Colores**</h1>
 ![](https://s-media-cache-ak0.pinimg.com/originals/bd/b8/76/bdb876a18d63c7cbbb4fb0dd8c2742c6.gif)
