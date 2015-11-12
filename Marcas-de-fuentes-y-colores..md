@@ -11,5 +11,8 @@ Marcas de fuentes y colores
 -Myriad Pro.
 -DIN.
 -Futura.
+-League Gothic.
+-Cabin.
+-Corbel.
 ```
 ![Las 10 tipografías más usadas por diseñadores web](http://www.desarrolloweb.com/archivoimg/general/2320.jpg)
