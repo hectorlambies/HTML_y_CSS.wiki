@@ -1,6 +1,6 @@
 Algunos de los motores de renderizado más notables son:  
 
-<strong>Gecko</strong>, utilizado en Mozilla Suite, y otros navegadores como Galeon.  
+<a href="https://es.wikipedia.org/wiki/Gecko_(motor_de_navegaci%C3%B3n)">Gecko</a>, utilizado en Mozilla Suite, y otros navegadores como Galeon.  
 <strong>Trident</strong>, el motor de Internet Explorer para Windows.  
 KHTML/WebCore</strong>, el motor de Konqueror. Antecesor del WebKit.  
 <strong>Presto</strong>, el antiguo motor de Opera.  
